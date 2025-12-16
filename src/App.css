@@ -1,0 +1,425 @@
+.sidebar-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.75rem;
+  margin: 0;
+}
+
+.sidebar-title {
+  margin: 0.4rem 0 0.2rem;
+  font-size: 1.8rem;
+}
+
+.sidebar-subtitle {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.sidebar-link {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  padding: 0.7rem 1rem;
+  border-radius: 12px;
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.sidebar-link.active,
+.sidebar-link:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-card {
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.3), rgba(14, 165, 233, 0.25));
+  padding: 1.25rem;
+  border-radius: 16px;
+  color: white;
+}
+
+.sidebar-card-title {
+  margin: 0 0 0.4rem;
+  font-weight: 700;
+}
+
+.sidebar-card-text {
+  margin: 0 0 0.8rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.sidebar-card-badge {
+  display: inline-flex;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.2);
+  font-weight: 600;
+}
+
+.dashboard-grid {
+  gap: 1.5rem;
+}
+
+.stats-grid {
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.stat-card h2 {
+  margin: 0.5rem 0 0;
+  font-size: 2.2rem;
+}
+
+.stat-label {
+  color: #64748b;
+  margin: 0;
+  font-weight: 600;
+}
+
+.highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.highlight-list {
+  margin: 0;
+  padding-left: 1.2rem;
+  color: #475569;
+}
+
+.highlight-list li {
+  margin-bottom: 0.4rem;
+}
+
+.highlight-footer {
+  margin: 0;
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.trip-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.trip-card-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+}
+
+.trip-card-eyebrow {
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: #94a3b8;
+  letter-spacing: 0.08em;
+}
+
+.trip-card-description {
+  margin: 0;
+  color: #475569;
+}
+
+.trip-card-meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.8rem;
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+.trip-participant-list {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.trip-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.trip-card-dates {
+  color: #64748b;
+  font-weight: 600;
+}
+
+.activity-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.activity-item {
+  display: flex;
+  gap: 0.9rem;
+  align-items: center;
+}
+
+.activity-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: rgba(37, 99, 235, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+.activity-title {
+  margin: 0;
+  font-weight: 600;
+}
+
+.activity-subtitle {
+  margin: 0.1rem 0 0;
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+.participant-board-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.75rem;
+}
+
+.participant-card {
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 14px;
+  padding: 0.7rem 0.9rem;
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+  background: white;
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.participant-card.active {
+  border-color: #2563eb;
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.15);
+}
+
+.participant-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  color: white;
+  font-weight: 700;
+}
+
+.participant-name {
+  margin: 0;
+  font-weight: 600;
+}
+
+.participant-email {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+.geo-search {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.search-results {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.8rem;
+}
+
+.search-result-item {
+  border: 1px solid rgba(15, 23, 42, 0.1);
+  background: white;
+  border-radius: 12px;
+  padding: 0.6rem 0.9rem;
+  text-align: left;
+}
+
+.manual-coordinates {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.point-group-title {
+  margin: 1rem 0 0.4rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.point-title {
+  margin: 0;
+  font-weight: 600;
+}
+
+.point-description {
+  margin: 0.25rem 0 0;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.point-votes {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.map-shell {
+  height: 360px;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.map-hint {
+  color: #94a3b8;
+  font-size: 0.9rem;
+  margin-top: 0.6rem;
+}
+
+.vote-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.vote-card {
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 16px;
+  padding: 0.9rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.vote-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.share-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.share-panel-subtitle {
+  margin: 0;
+  color: #475569;
+}
+
+.share-panel-row {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.share-link {
+  flex: 1;
+  padding: 0.6rem 0.8rem;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.05);
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
+
+.trip-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+}
+
+.trip-route {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #94a3b8;
+  font-size: 0.8rem;
+}
+
+.trip-dates {
+  margin: 0.2rem 0 0;
+  color: #475569;
+}
+
+.share-join {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.error-text {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.participant-board {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.participant-board-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.participant-board-caption {
+  margin: 0.2rem 0 0;
+  color: #94a3b8;
+}
+
+.participant-form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.vote-title {
+  margin: 0;
+  font-weight: 600;
+}
+
+.vote-subtitle {
+  margin: 0.2rem 0 0;
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+.map-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.point-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.trip-header-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.detail-grid {
+  gap: 1.5rem;
+}
